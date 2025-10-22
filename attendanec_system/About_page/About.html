@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Attendance Tracking System</title>
+  <link rel="stylesheet" href="../main_file/style.css">
+  <link rel="stylesheet" href="About.css">
+</head>
+
+<body>
+  <!-- Header -->
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">Attendance System</h1>
+      <span class="hamburger">&#9776;</span>
+      <ul class="nav-links">
+        <li><a href="../main_file/index.html">Home</a></li>
+          <li><a href="../About_page/About.html" class="active">About Us</a></li>
+        <li><a href="../Attendance_page/attendance.html">Attendance</a></li>
+        <li><a href="../Student_page/students.html">Students</a></li>
+        <li><a href="../Report_page/reports.html">Reports</a></li>
+        <li><a href="../contact_page/contact.html">Contact</a></li>
+        <li><a href="../login_page/login.html" class="btn-login">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main -->
+  <main class="about-main">
+    <section class="about-intro">
+      <h2>About Attendance Tracking System</h2>
+      <p>Our Attendance Tracking System is designed to simplify student attendance management, making it efficient,
+        accurate, and user-friendly. Our goal is to empower educators with the tools they need to focus on teaching
+        while we handle attendance seamlessly.</p>
+    </section>
+
+    <section class="team-section">
+      <h2>Meet Our Team</h2>
+      <div class="team-container">
+        <div class="team-card">
+          <img src="team1.jpg" alt="Team Member 1">
+          <h3>Tadese Birara</h3>
+          <p>Frontend Developer</p>
+        </div>
+        <div class="team-card">
+          <img src="team2.jpg" alt="Team Member 2">
+          <h3>Alice Johnson</h3>
+          <p>Backend Developer</p>
+        </div>
+        <div class="team-card">
+          <img src="team3.jpg" alt="Team Member 3">
+          <h3>John Smith</h3>
+          <p>UI/UX Designer</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Student Attendance System. All rights reserved.</p>
+  </footer>
+
+  <!-- Script -->
+  <script>
+    const hamburger = document.querySelector(".hamburger");
+    const navLinks = document.querySelector(".nav-links");
+    hamburger.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
+    });
+  </script>
+</body>
+
+</html>

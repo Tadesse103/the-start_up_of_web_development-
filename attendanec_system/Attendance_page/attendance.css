@@ -1,0 +1,122 @@
+*{
+  padding: 0;
+  margin: 0;
+  font-family: Arial, 'sanserf';
+  box-sizing: border-box;
+}
+
+
+:root {
+  --primary-color: #0d6efd;
+  --secondary-color: #28a745;
+  --warning-color: #dc3545;
+  --excellent-color: #ffc107;
+  --bg-color: #f8f9fa;
+  --text-color: #212529;
+  --hover-color: #e9f2ff;
+  --input-bg: #fff;
+}
+
+.attendance-section {
+  padding: 60px 20px;
+  background: var(--bg-color);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  margin: auto;
+  margin-top: 20px;
+}
+
+.section-title {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: var(--primary-color);
+  font-weight: 600;
+}
+
+/* Controls */
+.attendance-controls {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.attendance-controls input,
+.attendance-controls select {
+  padding: 12px 18px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.3s;
+  background: var(--input-bg);
+}
+
+.attendance-controls input:focus,
+.attendance-controls select:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 6px rgba(13,110,253,0.3);
+}
+
+/* Table */
+.table-wrapper {
+  overflow-x: auto;
+  margin: 0 auto;
+  max-width: 1000px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.05);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  text-align: center;
+}
+
+th, td {
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+th {
+  background: var(--primary-color);
+  color: #fff;
+  font-weight: 500;
+}
+
+tr:hover {
+  background: var(--hover-color);
+}
+
+/* Percent & Status */
+.percent {
+  font-weight: bold;
+  color: var(--secondary-color);
+}
+
+.status {
+  font-weight: bold;
+}
+
+.status:contains('⚠️') {
+  color: var(--warning-color);
+}
+
+.status:contains('🎖️') {
+  color: var(--excellent-color);
+}
+
+/* Responsive */
+@media(max-width:768px) {
+  .attendance-controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  th, td {
+    padding: 12px 8px;
+    font-size: 0.85rem;
+  }
+}

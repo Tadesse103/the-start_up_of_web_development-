@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>student section | Attendance Tracking System</title>
+  <link rel="stylesheet" href="../main_file/style.css">
+  <link rel="stylesheet" href="students.css">
+</head>
+<body>
+<header>
+  <nav class="navbar">
+    <h1 class="logo">Attendance System</h1>
+    <span class="hamburger">&#9776;</span>
+    <ul class="nav-links">
+      <li><a href="../main_file/index.html">Home</a></li>
+      <li><a href="../About_page/About.html">About Us</a></li>
+      <li><a href="../Attendance_page/attendance.html">Attendance</a></li>
+      <li><a href="../Student_page/students.html">Students</a></li>
+      <li><a href="../Report_page/reports.html">Reports</a></li>
+      <li><a href="../contact_page/contact.html">Contact</a></li>
+      <li><a href="../login_page/login.html" class="btn-login">Login</a></li>
+    </ul>
+  </nav>
+</header>
+  <!-- Students Section -->
+  <section id="students" class="students-section">
+    <div class="container">
+      <h2 class="section-title">Our Students</h2>
+      <div class="students-grid">
+        <div class="student-card">
+          <img src="https://via.placeholder.com/150" alt="Student Photo">
+          <h3>Jane Doe</h3>
+          <p>Computer Science</p>
+        </div>
+        <div class="student-card">
+          <img src="https://via.placeholder.com/150" alt="Student Photo">
+          <h3>John Smith</h3>
+          <p>Mathematics</p>
+        </div>
+        <div class="student-card">
+          <img src="https://via.placeholder.com/150" alt="Student Photo">
+          <h3>Mary Johnson</h3>
+          <p>Physics</p>
+        </div>
+        <div class="student-card">
+          <img src="https://via.placeholder.com/150" alt="Student Photo">
+          <h3>Michael Brown</h3>
+          <p>Biology</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <script>
+  const hamburger = document.querySelector('.hamburger');
+    const navLinks = document.querySelector('.nav-links');
+
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+
+  </script>
+</body>
+</html>

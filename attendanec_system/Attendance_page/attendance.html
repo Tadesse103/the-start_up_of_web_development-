@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>attendance| Attendance Tracking System</title>
+  <link rel="stylesheet" href="../main_file/style.css">
+  <link rel="stylesheet" href="attendance.css">
+</head>
+<body>
+    <header>
+      <nav class="navbar">
+        <h1 class="logo">Attendance System</h1>
+        <span class="hamburger">&#9776;</span>
+        <ul class="nav-links">
+          <li><a href="../main_file/index.html">Home</a></li>
+          <li><a href="../About_page/About.html">About Us</a></li>
+          <li><a href="../Attendance_page/attendance.html">Attendance</a></li>
+          <li><a href="../Student_page/students.html">Students</a></li>
+          <li><a href="../Report_page/reports.html">Reports</a></li>
+          <li><a href="../contact_page/contact.html">Contact</a></li>
+          <li><a href="../login_page/login.html" class="btn-login">Login</a></li>
+        </ul>
+      </nav>
+    </header>
+  <section id="attendance" class="attendance-section">
+    <div class="container">
+      <h2 class="section-title">University Attendance Tracker</h2>
+  
+      <!-- Controls -->
+      <div class="attendance-controls">
+        <input type="text" id="searchInput" placeholder="Search by student name or ID...">
+        <select id="filterStatus">
+          <option value="all">All</option>
+          <option value="excellent">Excellent</option>
+          <option value="low">Low Attendance</option>
+        </select>
+      </div>
+  
+      <!-- Attendance Table -->
+      <div class="table-wrapper">
+        <table id="attendanceTable">
+          <thead>
+            <tr>
+              <th>Student ID</th>
+              <th>Student Name</th>
+              <th>Department</th>
+              <th>Attendance %</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>CS101</td>
+              <td>Jane Doe</td>
+              <td>Computer Science</td>
+              <td class="percent">92%</td>
+              <td class="status">🎖️ Excellent</td>
+            </tr>
+            <tr>
+              <td>MA102</td>
+              <td>John Smith</td>
+              <td>Mathematics</td>
+              <td class="percent">70%</td>
+              <td class="status">⚠️ 2 days left</td>
+            </tr>
+            <tr>
+              <td>PH103</td>
+              <td>Mary Johnson</td>
+              <td>Physics</td>
+              <td class="percent">88%</td>
+              <td class="status">🎖️ Excellent</td>
+            </tr>
+            <tr>
+              <td>BI104</td>
+              <td>Michael Brown</td>
+              <td>Biology</td>
+              <td class="percent">65%</td>
+              <td class="status">⚠️ 3 days left</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+<script>
+  const hamburger = document.querySelector('.hamburger');
+  const navLinks = document.querySelector('.nav-links');
+
+  hamburger.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+  });
+
+</script>
+</body>
+</html>

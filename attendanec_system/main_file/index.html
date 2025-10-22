@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Attendance Tracking System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">Attendance System</h1>
+      <span class="hamburger">&#9776;</span>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="../About_page/About.html">About Us</a></li>
+        <li><a href="../Attendance_page/attendance.html">Attendance</a></li>
+        <li><a href="../Student_page/students.html">Students</a></li>
+        <li><a href="../Report_page/reports.html">Reports</a></li>
+        <li><a href="../contact_page/contact.html">Contact</a></li>
+        <li><a href="../login_page/login.html" class="btn-login">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+  <!-- Hero Section with Animated Background -->
+  <section class="hero">
+    <div class="hero-bg">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <div class="hero-content">
+      <h1>Welcome to  Ethio University Attendance Tracker</h1>
+      <p>Monitor and manage student attendance efficiently in one place.</p>
+      <a href="#dashboard" class="btn-primary">Go to Dashboard</a>
+    </div>
+  </section>
+  
+  <!-- Dashboard Cards -->
+  <section class="dashboard" id="dashboard">
+    <div class="cards-container">
+      <div class="card">
+        <h3>Total Students</h3>
+        <p>10,450</p>
+      </div>
+      <div class="card present">
+        <h3>Present Today</h3>
+        <p>4450</p>
+      </div>
+      <div class="card absent">
+        <h3>Absent Today</h3>
+        <p>6000</p>
+      </div>
+      <div class="card warnings">
+        <h3>Warning Attendance Alerts</h3>
+        <p>2500 ⚠️</p>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Recent Alerts -->
+  <section class="alerts">
+    <h2>Recent Attendance Alerts</h2>
+    <ul>
+      <li>John Smith - ⚠️ 2 days left</li>
+      <li>Michael Brown - ⚠️ 3 days left</li>
+      <li>Mary Johnson - 🎖️ Excellent Attendance</li>
+    </ul>
+  </section>
+  
+  <!-- Search Students -->
+  <section class="search-section">
+    <input type="text" placeholder="Search student by name or ID...">
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Student Attendance System. All rights reserved.</p>
+  </footer>
+  
+
+  <script src="main.js"></script>
+  <script>
+    const hamburger = document.querySelector(".hamburger");
+    const navLinks = document.querySelector(".nav-links");
+    hamburger.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
+    });
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+</body>
+
+</html>

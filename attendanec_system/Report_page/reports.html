@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Attendance Reports - Student Attendance Tracking System</title>
+  <link rel="stylesheet" href="../main_file/style.css">
+<link rel="stylesheet" href="reports.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">Attendance System</h1>
+      <span class="hamburger">&#9776;</span>
+      <ul class="nav-links">
+        <li><a href="../main_file/index.html">Home</a></li>
+        <li><a href="../About_page/About.html">About Us</a></li>
+        <li><a href="../Attendance_page/attendance.html">Attendance</a></li>
+        <li><a href="../Student_page/students.html">Students</a></li>
+        <li><a href="../Report_page/reports.html" class="btn-login">Reports</a></li>
+        <li><a href="../contact_page/contact.html">Contact</a></li>
+        <li><a href="../login_page/login.html" class="btn-login">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="report-section">
+      <h2>Student Attendance Reports from Admin</h2>
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>Student ID</th>
+              <th>Name</th>
+              <th>Total Classes</th>
+              <th>Present</th>
+              <th>Absent</th>
+              <th>Attendance %</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>0830</td>
+              <td>Alemu</td>
+              <td>30</td>
+              <td>28</td>
+              <td>2</td>
+              <td>93%</td>
+            </tr>
+            <tr>
+              <td>0891</td>
+              <td> surafel</td>
+              <td>30</td>
+              <td>27</td>
+              <td>3</td>
+              <td>90%</td>
+            </tr>
+            <tr>
+              <td>0731</td>
+              <td> dev</td>
+              <td>30</td>
+              <td>29</td>
+              <td>1</td>
+              <td>97%</td>
+            </tr>
+            </body>
+            <script>
+              const hamburger = document.querySelector('.hamburger');
+              const navLinks = document.querySelector('.nav-links');
+
+              hamburger.addEventListener('click', () => {
+                navLinks.classList.toggle('active');
+              });
+
+            </script>
+</html>
